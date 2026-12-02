@@ -1,0 +1,30 @@
+
+#neuralIntro canvas{opacity:.55}
+#neuralIntro .intro-caption{max-width:650px;bottom:112px}
+#neuralIntro .intro-caption h1{font-size:clamp(32px,3.8vw,58px);line-height:1.22;letter-spacing:.01em}
+#neuralIntro .intro-caption p{color:#b9c5cc}
+#neuralIntro .intro-enter{border-color:#d9bf9566;background:linear-gradient(110deg,#7ca6b224,#b89b6522)}
+.memory-field{position:absolute;inset:10% 0 29%;z-index:2;isolation:isolate}
+.memory-field:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 57% 46%,#a68c6b28,transparent 45%);pointer-events:none}
+.memory-links{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#b2b8d14f;stroke-width:.7;pointer-events:none}
+.memory-links path{stroke-dasharray:5 10;animation:memory-flow 22s linear infinite}
+.memory-fragment{position:absolute;padding:0;background:none;border:0;color:#e4e9ef;text-align:left;cursor:pointer;transition:filter .6s,transform .6s;filter:saturate(.65) brightness(.7);font:inherit}
+.memory-fragment.active,.memory-fragment:hover,.memory-fragment:focus-visible{filter:saturate(1) brightness(1);transform:translateY(-8px)}
+.memory-fragment:focus-visible{outline:2px solid #dce6ff;outline-offset:9px;border-radius:24px}
+.memory-image{display:block;position:relative;overflow:hidden;box-shadow:0 0 55px #92a1d222,inset 0 0 20px #fff2;border:1px solid #d4c8b755;border-radius:45% 55% 52% 48% / 55% 42% 58% 45%;aspect-ratio:1.35}
+.memory-image:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 32px #08131b88;border-radius:inherit}
+.memory-image img{width:100%;height:100%;object-fit:cover;display:block}
+.memory-dream{width:29%;left:46%;top:8%}
+.memory-emotion{width:16%;left:16%;top:25%}
+.memory-emotion .memory-image{aspect-ratio:.85}
+.memory-emotion img{height:160%;position:absolute;bottom:0}
+.memory-city{width:19%;left:76%;top:48%}
+.memory-city .memory-image{border-radius:20px;aspect-ratio:1.4;background:#eae8e2}
+.memory-label{display:flex;gap:12px;align-items:baseline;padding:14px 8px;font-size:16px;letter-spacing:.12em}
+.memory-label small{font-size:12px;color:#a5b5c3;letter-spacing:.05em}
+.memory-caption{position:absolute;left:45%;bottom:2%;font-size:13px;color:#b4c3cf;letter-spacing:.04em;line-height:1.7;max-width:39%;margin:0}
+#neuralIntro.is-connecting .memory-field{opacity:0;transform:scale(1.12);transition:opacity .6s,transform 1s}
+@keyframes memory-flow{to{stroke-dashoffset:-180}}
+@media(max-width:800px){.memory-field{inset:15% 0 44%}.memory-dream{width:43%;left:39%;top:0}.memory-emotion{width:24%;left:6%;top:21%}.memory-city{width:28%;left:64%;top:57%}.memory-caption{left:7%;bottom:-16%;max-width:85%;font-size:12px}.memory-label{font-size:14px;padding:9px 3px}.memory-label small{display:none}#neuralIntro .intro-caption{bottom:220px;left:7vw}#neuralIntro .intro-caption h1{font-size:32px}#neuralIntro .intro-entry{left:7vw;right:auto;bottom:105px;align-items:flex-start}}
+@media(max-height:650px) and (min-width:801px){.memory-field{inset:13% 0 38%}.memory-dream{width:23%;left:48%}.memory-emotion{width:12%;left:24%}.memory-city{width:14%}.memory-caption{bottom:-10%}#neuralIntro .intro-caption h1{font-size:34px}}
+@media(prefers-reduced-motion:reduce){.memory-links path{animation:none}.memory-fragment{transition:none}.memory-fragment.active,.memory-fragment:hover{transform:none}}

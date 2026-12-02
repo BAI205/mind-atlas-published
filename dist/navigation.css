@@ -1,0 +1,36 @@
+/* A single visible navigation path: capability -> evidence -> project. */
+.hero .ability-dock{visibility:visible;opacity:1;transform:none;inset:auto 5vw 52px;width:auto;max-width:none;padding:8px 12px;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:16px;z-index:7;background:linear-gradient(120deg,#233b456e,#1e193cba 60%,#15282e80)}
+.hero .ability-dock a,.hero .ability-dock a:not(:first-child){padding:14px 16px;border-radius:10px}
+.hero .ability-dock strong{font-size:14px;margin-top:9px}
+.hero .ability-dock small{display:block;font-size:12px;color:#acb9cc;margin-top:10px}
+.hero .ability-dock a.active small,.hero .ability-dock a:hover small{color:#d4eee7}
+.hero .ability-dock a>span{font-size:10px}
+.hero .hero-caption{bottom:205px;left:5vw;max-width:340px}
+.hero .hero-caption p{font-size:30px;margin:12px 0}
+.hero .hero-caption #activeShort{font-size:14px;line-height:1.6}
+.home-instruction{position:absolute;left:5vw;bottom:165px;font-size:12px;color:#aab4cc;z-index:3;margin:0}
+.hero-identity{position:absolute;top:164px;left:5vw;display:flex;flex-direction:column;gap:9px;z-index:3;color:#c5c6df}
+.hero-identity p{font-size:16px;margin:0;color:#f2f0ff}
+.hero-identity span{font-size:13px}
+.hero-identity a{font-size:12px;width:max-content;padding:6px 0;border-bottom:1px solid #b7c9ff55;color:#b7c9ff}
+.hero .hero-art{inset:70px 0 180px}
+.hero .scroll-note{bottom:18px;font-size:10px}
+.brain-point{z-index:4}.brain-point b{width:30px;height:30px;font-size:9px;transition:background .3s,box-shadow .3s}
+.hero-art #brainPoints{pointer-events:none}.hero-art #brainPoints a{pointer-events:auto}
+.breadcrumbs{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;line-height:1.6;color:#a7aec6;margin-bottom:35px}
+.breadcrumbs a{color:#c1cff3;border-bottom:1px solid #b7c9ff40;padding-bottom:2px}
+.breadcrumbs a:hover{color:white;border-color:white}.breadcrumbs [aria-current]{color:#eceaf9}
+.capability-intro{padding:130px 6vw 24px}
+.capability-heading .eyebrow{font-size:11px}.capability-heading h1{font-size:clamp(36px,4.5vw,64px);font-weight:400;letter-spacing:-.045em;margin:16px 0}
+.capability-heading p{font-size:18px;color:#c2bbdf;margin:0;line-height:1.6}.capability-guide{font-size:14px;color:#a7a8cf;margin-top:18px}
+.capability-work{padding:24px 6vw 80px}.capability-work .section-top h2,.explore-more h2{font-size:22px;font-weight:400;margin:0}
+.capability-work .related-grid{margin-top:24px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:6vw;align-items:start}
+.capability-work .project-art{aspect-ratio:1.8}.card-evidence{font-size:14px;line-height:1.8;color:#aeb8ce;margin-top:16px}
+.evidence-guide{padding:28px 0}.evidence-guide h3{font-size:25px;font-weight:400;margin:18px 0}.evidence-guide>p{font-size:16px;line-height:1.9;color:#aeb8ce}.evidence-guide .tags span{font-size:12px}
+.evidence-guide>p.content-note{font-size:12px}.explore-more{padding-block:65px}.explore-more .ability-tabs{margin:30px 0 24px;justify-content:flex-start;gap:15px}
+.all-work-link{font-size:14px;color:#b7c9ff;border-bottom:1px solid #b7c9ff55;padding-bottom:5px}
+.project-return{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:25px;padding-bottom:65px;font-size:14px}
+.route-curtain>span{font-size:clamp(30px,5vw,55px);letter-spacing:-.03em}
+@media(min-width:601px) and (max-height:740px){.hero{min-height:690px}.hero .hero-art{inset:70px 0 175px}.hero-identity{top:145px}.hero .hero-caption{bottom:205px}}
+@media(max-width:900px){.hero-identity{top:147px}.hero .ability-dock a,.hero .ability-dock a:not(:first-child){padding:14px 10px}.hero .ability-dock strong{font-size:12px}.hero .ability-dock small{font-size:10px}.hero .hero-art{inset:105px -8vw 200px}}
+@media(max-width:600px){.hero{min-height:880px}.hero-identity{top:128px}.hero-identity span{font-size:12px}.hero .hero-art{inset:200px -25vw 300px}.hero .hero-caption{bottom:265px}.hero .hero-caption p{font-size:25px}.hero .hero-caption #activeShort{font-size:12px}.home-instruction{bottom:240px;font-size:11px}.hero .ability-dock{grid-template-columns:repeat(2,minmax(0,1fr));bottom:45px;padding:6px;max-height:none}.hero .ability-dock a,.hero .ability-dock a:not(:first-child){padding:11px 12px!important}.hero .ability-dock a:last-child{grid-column:1/-1}.hero .ability-dock a>span{display:none}.hero .ability-dock strong{font-size:13px;margin:0}.hero .ability-dock small{font-size:10px;margin-top:5px}.hero .scroll-note{font-size:9px}.capability-intro{padding:115px 5vw 20px}.capability-work{padding:20px 5vw 55px}.capability-work .related-grid{grid-template-columns:1fr;gap:15px}.capability-work .project-art{aspect-ratio:1.5}.capability-heading p{font-size:16px}.breadcrumbs{font-size:12px;margin-bottom:25px}.evidence-guide{padding-top:10px}.project-return{flex-wrap:wrap}.hero .brain-point span{display:none}}

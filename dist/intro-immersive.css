@@ -1,0 +1,15 @@
+
+/* Immersive neural opening */
+#neuralIntro{background:#030410}
+#neuralIntro::before{background:linear-gradient(0deg,#030410dd 0%,transparent 36%,transparent 78%,#03041088),radial-gradient(ellipse at 55% 45%,transparent 30%,#03041033)}
+#neuralIntro .intro-bridge{opacity:0}
+#neuralIntro.is-connecting .intro-bridge{opacity:.85}
+#neuralIntro .intro-caption{bottom:115px;max-width:440px}
+#neuralIntro .intro-caption h1{font-size:clamp(42px,5.6vw,80px);font-weight:300;letter-spacing:-.05em;line-height:1.05;margin-bottom:18px}
+#neuralIntro .intro-caption .intro-eyebrow{font-size:12px;letter-spacing:.24em;color:#9aaacf;margin-bottom:20px}
+#neuralIntro .intro-caption p{font-size:14px;color:#adb8d3}
+#neuralIntro .intro-entry{left:auto;right:4.5vw;bottom:126px;transform:none;align-items:flex-end}
+#neuralIntro .intro-enter{min-width:210px;padding:19px 30px;background:linear-gradient(110deg,#536da125,#8870b81a);border-color:#b2c9ef66;box-shadow:0 0 45px #7191da15}
+#neuralIntro .intro-enter:hover{background:#8697d333;border-color:#d0dfff}
+#neuralIntro .intro-bottom{border-top:1px solid #afbee020;padding-top:20px}
+@media(max-width:700px){#neuralIntro .intro-caption{top:auto;bottom:220px;left:7vw}#neuralIntro .intro-caption h1{font-size:46px}#neuralIntro .intro-caption p{display:block}#neuralIntro .intro-entry{left:7vw;right:auto;bottom:105px;align-items:flex-start}#neuralIntro .intro-bottom{left:7vw;right:7vw}#neuralIntro .intro-entry>span{font-size:11px}#neuralIntro .intro-caption .intro-eyebrow{font-size:11px}}
