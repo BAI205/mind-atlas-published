@@ -1,4 +1,4 @@
-import {assets,works} from './works.js';
+import {assets,works} from './works.js?v=images-20261214';
 
 export function exhibitionPage(w,back,videoHTML){
  const film=w.kind==='film'||w.kind==='sound';

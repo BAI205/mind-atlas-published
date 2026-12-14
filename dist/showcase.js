@@ -1,4 +1,4 @@
-import {works,assets} from './works.js';
+import {works,assets} from './works.js?v=images-20261214';
 const border="<svg class=\"slice-outline\" viewBox=\"0 0 250 320\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><rect class=\"slice-rim\" x=\"1\" y=\"1\" width=\"248\" height=\"318\" rx=\"16\"/><path class=\"slice-inlay\" d=\"M16 235H234M19 242H42M208 242H231M18 291Q77 276 121 291T232 290\"/><path class=\"slice-glint\" d=\"M2 70V17Q2 2 17 2H91M159 318H233Q248 318 248 303V251\"/><rect class=\"slice-pulse\" x=\"2\" y=\"2\" width=\"246\" height=\"316\" rx=\"15\"/></svg>";
 export function showcaseCover(a){const w=works.find(w=>w.n===a.n);let content='';if(w.kind==='brand')content='<span class="flat-poster poster-red"><img src="'+assets['brand-poster']+'" alt=""></span><span class="flat-poster poster-blue"><img src="'+assets['brand-poster']+'" alt=""></span>';
 else if(w.kind==='ui')content=['ui-harbor','ui-lighthouse','ui-garden'].map(key=>'<img class="flat-screen" src="'+assets[key]+'" alt="">').join('');

@@ -1,4 +1,4 @@
-import {showcaseLayout,depthAppearance} from './home-models.js';
+import {showcaseLayout,depthAppearance} from './home-models.js?v=images-20261214';
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 export function exploreOrbit(stage){
  if(!stage)return()=>{};const host=stage.closest('.universe-home'),cards=[...stage.querySelectorAll('.orbit-position')],links=cards.map(c=>c.firstElementChild),narrow=matchMedia('(max-width:600px)'),controller=new AbortController(),signal=controller.signal;

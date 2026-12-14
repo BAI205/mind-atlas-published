@@ -1,11 +1,12 @@
-import {assets,works} from './works.js';
+import {thumbnails,fullAssets,works} from './works.js?v=images-20261214';
+import {imageTag} from './image-assets.js?v=images-20261214';
 
 export function exhibitionPage(w,back,videoHTML){
  const next=works[(works.indexOf(w)+1)%works.length];
  return `<article class="spatial-project spatial-${w.kind}" data-work="${w.n}"><section class="spatial-room"><div class="spatial-sticky">
- <img class="spatial-haze" src="${assets[w.cover]}" alt="" aria-hidden="true"><div class="spatial-grid" aria-hidden="true"></div><div class="spatial-light" aria-hidden="true"></div>
+ <img class="spatial-haze" src="${thumbnails[w.cover]}" decoding="async" alt="" aria-hidden="true"><div class="spatial-grid" aria-hidden="true"></div><div class="spatial-light" aria-hidden="true"></div>
  <header class="spatial-heading"><a href="${back}">返回作品</a><span>${w.type}</span><h1>${w.title}</h1></header>
- <div class="spatial-field" aria-label="可拖动的作品空间">${w.gallery.map(([key,label],i)=>`<button class="spatial-piece piece-${i}" data-piece="${i}" data-full-image="${assets[key]}" data-image-caption="${label}" aria-label="${label}，点击放大，方向键移动"><span class="spatial-mount"><img src="${assets[key]}" alt="${label}" draggable="false"><span class="spatial-piece-label">${label}<i>＋</i></span></span></button>`).join('')}</div>
+ <div class="spatial-field" aria-label="可拖动的作品空间">${w.gallery.map(([key,label],i)=>`<button class="spatial-piece piece-${i}" data-piece="${i}" data-full-image="${fullAssets[key]}" data-image-caption="${label}" aria-label="${label}，点击放大，方向键移动"><span class="spatial-mount">${imageTag(key,label,{sizes:'(max-width: 700px) 70vw, 460px',loading:'eager'})}<span class="spatial-piece-label">${label}<i>＋</i></span></span></button>`).join('')}</div>
  <div class="spatial-dock"><span>拖动画面 · 滚动展开</span><div>${w.videos?.length?'<button class="spatial-play" data-cinema-open><i aria-hidden="true">▶</i> 播放作品</button>':''}<button class="spatial-reset" aria-label="复原作品位置" title="复原作品位置">复原位置</button></div></div>
  </div></section><section class="spatial-details"><div><span class="eyebrow">${w.type}</span><h2>${w.title}</h2><p>${w.summary}</p></div><dl><div><dt>展示重点</dt><dd>${w.facts.join(' · ')}</dd></div>${w.tools?`<div><dt>制作工具</dt><dd>${w.tools}</dd></div>`:''}</dl></section><nav class="spatial-end" aria-label="继续探索"><a href="#/work">全部作品</a><a href="#/project/${next.n}?from=work"><span>下一件作品</span><strong>${next.title}</strong></a></nav>
  ${w.videos?.length?`<dialog class="spatial-cinema" aria-label="${w.title} · 影像放映"><header><span>${w.title}</span><button data-cinema-close aria-label="关闭放映">关闭 ×</button></header>${videoHTML}</dialog>`:''}</article>`;

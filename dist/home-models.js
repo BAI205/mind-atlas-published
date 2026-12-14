@@ -1,5 +1,7 @@
-import {works,assets} from './works.js';
-const img=(key,cls='')=>`<spanmg class="${cls}" src="${assets[key]}" alt="" draggable="false" decoding="async">`;
+import {works} from './works.js?v=images-20261214';
+import {imageTag} from './image-assets.js?v=images-20261214';
+export const homeImageKeys=['brand-poster','dream-cover','ui-garden','ui-lighthouse','family-scene','family-cover','sound-a','time-cover'];
+const img=(key,cls='')=>imageTag(key,'',{className:cls,thumbnail:true,loading:'eager'});
 const models={
  '01':()=>`<div class="brand-sculpture"><span class="brand-leaf brand-leaf-red">${img('brand-poster')}</span><span class="brand-leaf brand-leaf-blue">${img('brand-poster')}</span><span class="brand-spine"></span><span class="object-plinth"></span></div>`,
  '02':()=>`<div class="dream-sculpture"><span class="dream-orbit dream-orbit-back"></span><span class="dream-portal">${img('dream-cover')}</span><span class="dream-orbit dream-orbit-front"></span><span class="portal-foot"></span></div>`,
